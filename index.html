@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="style.css">
+<script src="funcoes.js"></script>
+<link rel="shortcut icon" href="imagens/Sem título.png"type="image/x-icon">favicon
+<style>
+
+.modal-login {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 2000;
+}
+.modal-login.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+.modal-conteudo {
+    background: #1a1a1a;
+    border: 2px solid #c4170c;
+    padding: 30px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+}
+.fechar-login {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 22px;
+    color: #eaeaea;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.fechar-login:hover {
+    color: #c4170c;
+}
+.modal-conteudo h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+.campo-grupo {
+    margin-bottom: 15px;
+}
+.campo-grupo label {
+    display: block;
+    color: #eaeaea;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.campo-grupo input {
+    width: 100%;
+    padding: 10px;
+    background: #121212;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+}
+.campo-grupo input:focus {
+    border-color: #c4170c;
+    outline: none;
+}
+.btn-enviar-login {
+    width: 100%;
+    padding: 12px;
+    background: #c4170c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 10px;
+}
+.btn-enviar-login:hover {
+    background: #e61f10;
+    transform: scale(1.02);
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button id="btn-entrar-topo">ENTRAR</button>
+    </div>
+</header>
+
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1>Cenad Noticias</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+<section class="destaques">
+    <div class="secundarias">
+        <div class="card">
+            <h3>Página Inicial</h3>
+        </div>
+    </div>
+</section>
+
+<section class="grid">
+
+    <div class="noticias">
+
+        <article class="noticia">
+            <img src="imagens/e2.avif">
+            <div style="padding-left:20px;">
+                <a href="sites/economia.html" style="text-decoration: none;">
+                    <h2>Galípolo diz que uso de dinheiro de fraudes do Master 'chama atenção', mas minimiza risco ao sistema financeiro: '3ª divisão'</h2>
+                    <p style="padding-top: 10px;">
+                    Investigações sobre conduta de Daniel Vorcaro, dono do banco, apontam pagamentos a senador e financiamento de filme sobre Bolsonaro, além de vida de luxo. Galípolo participou de audiência no Senado e foi questionado sobre atuação do Banco Central no caso.
+                    </p>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="imagens/t1.avif">
+            <div style="padding-left:20px;">
+                <a href="sites/tecnologia.html" style="text-decoration: none;">
+                    <h2>OpenAI evita derrota judicial para Elon Musk, mas julgamento expõe rivalidade e crises na elite da IA</h2>
+                    <p style="padding-top: 10px;">
+                    Seguradora acusa o chatbot de ajudar uma ex-funcionária a sobrecarregar a Justiça com ações sem fundamento; OpenAI afirma que a ferramenta não substitui advogados e pede rejeição do processo.
+                    </p>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="imagens/p2.avif">
+            <div style="padding-left:20px;">
+                <a href="sites/noticias/politica/2.html" style="text-decoration: none;">
+                    <h2>Lula diz a empresários que escala 6x1 vai respeitar realidades de setores: 'Ninguém vai impor na marra'</h2>
+                    <p style="padding-top: 10px;">
+                    Em comissão no Congresso, Confederações de empregadores alertam para redução de produtividade, aumento do custo de vida e defendem negociações coletivas.
+                    </p>
+                </a>
+            </div>
+            </article>
+
+    </div>
+
+    <aside class="sidebar">
+        <h3>Ultimas noticias</h3>
+        <ul style="list-style: square;">
+            <br>
+            <li>Quem Ama Cuida: personagem de Tatá Werneck surta com fim de namoro</li>
+            <br>
+            <li>Giulia Be e Wanessa revelam histórias com seus ídolos famosos</li>
+            <br>
+            <li>EUA não têm pressa em prorrogar trégua comercial com China, diz Bessent</li>
+            <br>
+            <li>Camisa do Brasil na Copa do Mundo é a mais cara entre países campeões e tem alta acima da inflação</li>
+        </ul>
+    </aside>
+
+</section>
+
+</main>
+
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="sites/politica.html"><li>Política</li></a>
+    <a href="sites/economia.html"><li>Economia</li></a>
+    <a href="sites/tecnologia.html"><li>Tecnologia</li></a>
+    <a href="sites/esportes.html"><li>Esportes</li></a>
+    <a href="sites/entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<div class="modal-login" id="janela-login">
+    <div class="modal-conteudo">
+        <div class="fechar-login" id="btn-fechar-login">✕</div>
+        <h2>Acesse sua Conta</h2>
+        <form id="formulario-login">
+            <div class="campo-grupo">
+                <label for="login-email">E-mail ou Usuário</label>
+                <input type="email" id="login-email" placeholder="exemplo@c1.com" required>
+            </div>
+            <div class="campo-grupo">
+                <label for="login-senha">Senha</label>
+                <input type="password" id="login-senha" placeholder="Sua senha secreta" required>
+            </div>
+            <button type="submit" class="btn-enviar-login">ENTRAR</button>
+        </form>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+
+</body>
+</html>

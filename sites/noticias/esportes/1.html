@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../../../style.css">
+<script src="../../../funcoes.js"></script>
+</head>
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1 style="display: block; margin-left: 110px;">Portal Cenad</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+<!-- DESTAQUES------------------------ -->
+<section class="destaques">
+    <div class="principal">
+    <h1>Convocação de Neymar gera divisão nas redes sociais</h1>
+    
+    <p>
+        <br>
+        Torcedores se dividem entre críticas e apoio após anúncio da Seleção.
+    </p>
+
+    <p>
+        Há 1 hora em Esportes
+    </p>
+
+    <p>
+        <br>
+        A convocação de Neymar para a Seleção Brasileira reacendeu debates intensos nas redes sociais.
+        <br><br>
+
+        Parte do público criticou a decisão, alegando que o jogador teria sido beneficiado por influência e histórico.
+        <br><br>
+
+        Outros torcedores defenderam sua presença, destacando sua experiência e capacidade de decidir partidas importantes.
+    </p>
+
+    <div style="text-align: center;">
+        <img src="../../../imagens/ec1.avif" alt="" height="400px">
+    </div>
+
+    <p>
+        <br><br>
+
+        Muitos tratam a participação do camisa 10 como sua “última dança” em uma Copa do Mundo.
+        <br><br>
+
+        O caso também chamou atenção por um erro curioso de categorização em um portal, que publicou a notícia como Tecnologia.
+        <br><br>
+
+        A repercussão mostra a força do jogador dentro e fora de campo, mesmo em fases de recuperação.
+    </p>
+</div>
+
+</section>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+        
+    
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../../politica.html"><li>Política</li></a>
+    <a href="../../economia.html"><li>Economia</li></a>
+    <a href="../../tecnologia.html"><li>Tecnologia</li></a>
+    <a href="../../esportes.html"><li>Esportes</li></a>
+    <a href="../../entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

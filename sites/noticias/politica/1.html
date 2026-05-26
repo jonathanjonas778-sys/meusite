@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../../../style.css">
+<script src="../../../funcoes.js"></script>
+</head>
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1 style="display: block; margin-left: 110px;">Portal Cenad</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+<!-- DESTAQUES -->
+<section class="destaques">
+    <div class="principal">
+        <h1>Presidente do PT diz que Rodrigo Pacheco não será candidato ao governo de MG</h1>
+        <p>
+            <br>
+            Senador do PSB era aposta do PT no estado. Lula esperava que Pacheco desse palanque à campanha à reeleição presidencial em outubro.
+        </p>
+        <p>
+            Há 1 hora em Eleições 2026
+        </p>
+
+        <p>
+            <br>
+            O senador Rodrigo Pacheco (PSB-MG) vinha sendo trabalhado pelo presidente Lula e pelo Partido dos Trabalhadores como o principal nome para liderar a chapa governista ao governo de Minas Gerais. O objetivo era garantir um palanque forte para a reeleição de Lula no segundo maior colégio eleitoral do país.
+            <br>
+            <br>
+No entanto, as negociações esfriaram e, segundo Edinho Silva, o próprio Pacheco optou por não disputar o governo mineiro.
+            <br>
+            <br>
+"Em Minas Gerais, nós estávamos trabalhando com a candidatura do Rodrigo Pacheco. Infelizmente, ele optou por não ser candidato. Nós reabrimos o diálogo em Minas Gerais." — Edinho Silva, presidente do PT.
+O Contexto Político em Minas Gerais
+        </p>
+        <div style="text-align: center;">
+            <img src="../../../imagens/p1.jpg" alt="" height="400px">
+        </div>
+<p>
+    Troca de Partido: Em abril, Pacheco migrou do PSD para o PSB (mesmo partido do vice-presidente Geraldo Alckmin), uma movimentação que muitos analistas viram como o passo definitivo para consolidar sua candidatura com o apoio do governo federal. Porém, nos bastidores, o senador já demonstrava desânimo com a fragmentação de apoios no estado.
+    <br><br>
+
+    A importância de MG: Minas Gerais é considerado um estado crucial e um termômetro histórico para a eleição presidencial (quem ganha em Minas, geralmente ganha a presidência).
+    <br><br>
+
+    Os planos da oposição: Com a saída de Pacheco do radar, a direita se organiza em torno de nomes como Mateus Simões (atual governador e sucessor de Romeu Zema pelo Novo) e o senador Cleitinho Azevedo (Republicanos).O que o PT fará agora? (Os Planos B)
+
+    <br><br>
+
+Como o partido ficou sem o seu candidato principal no estado, as lideranças partidárias reabriram as conversas. Os nomes de bastidores que ganham força para tentar costurar o palanque de Lula em Minas são:
+    <br><br>
+    <ul>
+        <li>Josué Alencar: Empresário, atual vice-governador de São Paulo (mas com forte ligação com Minas e filho de José Alencar, antigo vice de Lula).</li>
+        <li>Alexandre Kalil (PDT): Ex-prefeito de Belo Horizonte.</li>
+        <li>Marília Campos (PT): Prefeita de Contagem.</li>
+    </ul>
+        </p>
+        </p>
+    </div>
+</section>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+        
+    
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../../politica.html"><li>Política</li></a>
+    <a href="../../economia.html"><li>Economia</li></a>
+    <a href="../../tecnologia.html"><li>Tecnologia</li></a>
+    <a href="../../esportes.html"><li>Esportes</li></a>
+    <a href="../../entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

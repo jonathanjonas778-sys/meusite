@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../../../style.css">
+<script src="../../../funcoes.js"></script>
+</head>
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1 style="display: block; margin-left: 110px;">Portal Cenad</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+<!-- DESTAQUES------------------------ -->
+<section class="destaques">
+    <div class="principal">
+    <h1>Julgamento entre Musk e OpenAI revela disputa por controle e futuro da IA</h1>
+    
+    <p>
+        <br>
+        Depoimentos expõem conflitos internos e estratégia bilionária no setor tecnológico.
+    </p>
+
+    <p>
+        Há 5 horas em Tecnologia
+    </p>
+
+    <p>
+        <br>
+        O processo entre Elon Musk e a OpenAI revelou detalhes inéditos sobre a criação e evolução da empresa.
+        <br><br>
+
+        A acusação afirmava que a OpenAI abandonou sua proposta original sem fins lucrativos para se tornar uma gigante comercial.
+        <br><br>
+
+        Já a defesa apresentou e-mails que mostram que o próprio Musk defendia mudanças estruturais para viabilizar financeiramente o projeto.
+    </p>
+
+    <div style="text-align: center;">
+        <img src="../../../imagens/t3.avif" alt="" height="400px">
+    </div>
+
+    <p>
+        <br><br>
+
+        O julgamento contou com depoimentos de grandes nomes da tecnologia, incluindo executivos de alto escalão.
+        <br><br>
+
+        O veredito final se baseou no prazo legal, encerrando o caso sem análise completa do mérito.
+        <br><br>
+
+        Mesmo assim, o episódio reforça a disputa global por liderança no desenvolvimento de inteligência artificial.
+    </p>
+</div>
+
+</section>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+        
+    
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../../politica.html"><li>Política</li></a>
+    <a href="../../economia.html"><li>Economia</li></a>
+    <a href="../../tecnologia.html"><li>Tecnologia</li></a>
+    <a href="../../esportes.html"><li>Esportes</li></a>
+    <a href="../../entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../funcoes.js"></script>
+</head>
+
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1>Cenad Noticias</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+
+        <!-- repetir bloco -->
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/Fu3gOCtfsFK7w41kqQM7u4ZjkS0=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/I/kewpvrQGSXDs09FjiMsw/2026-05-18t211016z-1295211163-up1em5i1mt2id-rtrmadp-3-soccer-worldcup-bra.jpg">
+            <div>
+                <a href="noticias/esportes/1.html" style="text-decoration: none;">
+                    <h2>Neymar é convocado para a Copa e internet não perdoa: 'Chorou tanto que entrou na lista'</h2>
+                    <p>
+                    Decisão de Ancelotti dividiu brasileiros nas redes sociais: enquanto alguns comemoraram a convocação, outros criticaram a escolha do treinador. Veja memes.
+                    </p>
+                    <span>Há 21 horas em Tecnologia</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/qFnlDHxYcLhdYotE7EcJmUbWb9A=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/Z/td5FS4TY6gIuOA6z2e0A/imagem-1200-largura.jpg">
+            <div>
+                <a href="noticias/esportes/2.html" style="text-decoration: none;">
+                    <h2>Copa 2026: com Neymar chamado, veja memes da convocação da seleção brasileira de Carlo Ancelotti</h2>
+                    <p>
+                        O italiano convocou os 26 jogadores que defenderão o Brasil na Copa do Mundo de 2026 nesta segunda (18).
+                    </p>
+                    <span>Há 20 horas - Brasil</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/Fu3gOCtfsFK7w41kqQM7u4ZjkS0=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/I/kewpvrQGSXDs09FjiMsw/2026-05-18t211016z-1295211163-up1em5i1mt2id-rtrmadp-3-soccer-worldcup-bra.jpg">
+            <div>
+                <a href="noticias/esportes/3.html" style="text-decoration: none;">
+                    <h2>Panini vai atualizar figurinhas da seleção após convocação; veja quem entra e sai no álbum da Copa</h2>
+                    <p>Técnico Carlo Ancelotti anunciou os 26 brasileiros escolhidos para competir a Copa do Mundo deste ano. Entre eles, Neymar Jr., Igor Thiago, Rayan, Bremer, Endrick e outros oito jogadores que não estão no álbum.
+                    </p>
+                    <span>Há 3 horas - Brasília</span>
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../index.html"><li>Inicio</li></a>
+    <a href="politica.html"><li>Política</li></a>
+    <a href="economia.html"><li>Economia</li></a>
+    <a href="tecnologia.html"><li>Tecnologia</li></a>
+    <a href="esportes.html"><li>Esportes</li></a>
+    <a href="entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

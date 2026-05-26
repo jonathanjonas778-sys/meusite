@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../funcoes.js"></script>
+</head>
+
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1>Cenad Noticias</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+
+        <!-- repetir bloco -->
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/qsaekknZPuzXzgLDaMc6aBGp19k=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/d/llVm1pQKCUKtRG8b84QQ/globo-canal-4-20260428-2000-frame-79016.jpeg">
+            <div>
+                <a href="noticias/tecnologia/1.html" style="text-decoration: none;">
+                    <h2>OpenAI evita derrota judicial para Elon Musk, mas julgamento expõe rivalidade e crises na elite da IA</h2>
+                    <p>Decisão favorável à OpenAI impede avanço de processo movido por Elon Musk, mas julgamento revelou disputas internas, críticas a Sam Altman e tensões sobre o futuro da inteligência artificial.
+                    </p>
+                    <span>Há 7 horas em Tecnologia</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/4LfHK-IYGG1IY1pySKpfG_qaQb4=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/G/2QDIvUTmuV4oP2QYlmqg/ap26105015984564.jpg">
+            <div>
+                <a href="noticias/tecnologia/2.html" style="text-decoration: none;">
+                    <h2>OpenAI diz que ChatGPT não é advogado e pede rejeição de ação de seguradora</h2>
+                    <p>Seguradora acusa o chatbot de ajudar uma ex-funcionária a sobrecarregar a Justiça com ações sem fundamento; OpenAI afirma que a ferramenta não substitui advogados e pede rejeição do processo.
+                    </p>
+                    <span>Ontem em Tecnologia</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="https://s2-g1.glbimg.com/zG3IXo5YPnPcCkUztU3-Kjg5-GI=/810x456/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/n/AOBmM5RASPRoREJa12hw/fotojet-23-.jpg">
+            <div>
+                <a href="noticias/tecnologia/3.html" style="text-decoration: none;">
+                    <h2>Entenda os principais momentos do julgamento entre Musk e OpenAI nos EUA</h2>
+                    <p>
+                    Processo iniciado por Musk em 2024 acusa a OpenAI de abandonar sua missão original sem fins lucrativos. Após três semanas de audiências, o júri deve começar a decidir o caso.
+                    </p>
+                    <span>Ontem em Tecnologia</span>
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../index.html"><li>Inicio</li></a>
+    <a href="politica.html"><li>Política</li></a>
+    <a href="economia.html"><li>Economia</li></a>
+    <a href="tecnologia.html"><li>Tecnologia</li></a>
+    <a href="esportes.html"><li>Esportes</li></a>
+    <a href="entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

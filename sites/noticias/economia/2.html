@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../../../style.css">
+<script src="../../../funcoes.js"></script>
+</head>
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1 style="display: block; margin-left: 110px;">Portal Cenad</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+<!-- DESTAQUES -->
+<section class="destaques">
+    <div class="principal">
+    <h1>Galípolo diz que uso de dinheiro de fraudes do Master 'chama atenção', mas minimiza risco ao sistema financeiro: '3ª divisão'</h1>
+    
+    <p>
+        <br>
+        Presidente do BC explica classificação da instituição e aponta foco das investigações.
+    </p>
+
+    <p>
+        Há 5 horas em Economia
+    </p>
+
+    <p>
+        <br>
+        O presidente do Banco Central, Gabriel Galípolo, afirmou que o Banco Master não representa risco sistêmico para o sistema financeiro nacional.
+        <br><br>
+
+        Segundo ele, a instituição está classificada como “S3”, um segmento que inclui bancos de menor porte e com baixa participação no mercado.
+        <br><br>
+
+        O Banco Master representa menos de 0,5% dos ativos do sistema financeiro, o que reduz significativamente a possibilidade de um efeito dominó em caso de colapso.
+    </p>
+
+    <div style="text-align: center;">
+        <img src="../../../imagens/e2.avif" alt="" height="400px">
+    </div>
+
+    <p>
+        <br><br>
+
+        Apesar disso, o foco das investigações está no destino dos recursos movimentados pelo banco. Há suspeitas de lavagem de dinheiro, fraudes e uso indevido para financiar atividades diversas.
+        <br><br>
+
+        Entre os pontos investigados estão o financiamento de produções internacionais, pagamentos a figuras políticas e gastos com luxo.
+        <br><br>
+
+        O caso também envolve suspeitas dentro do próprio Banco Central, com servidores sendo investigados por possíveis irregularidades e recebimento de propinas.
+    </p>
+</div>
+</section>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+        
+    
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../../politica.html"><li>Política</li></a>
+    <a href="../../economia.html"><li>Economia</li></a>
+    <a href="../../tecnologia.html"><li>Tecnologia</li></a>
+    <a href="../../esportes.html"><li>Esportes</li></a>
+    <a href="../../entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

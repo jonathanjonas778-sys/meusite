@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal G1 Clone</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../funcoes.js"></script>
+</head>
+
+<body>
+
+<!-- NAV SUPERIOR -->
+<header class="topbar">
+    <div class="top-links">
+        <a class="azul">c1.com</a>
+        <a class="vinho">c1sports</a>
+        <a class="verde">c1futebol</a>
+        <a class="laranja">c1show</a>
+        <a>vídeos</a>
+    </div>
+
+    <div class="user">
+        <a>ASSINE JÁ</a>
+        <a>MINHA CONTA</a>
+        <button>ENTRAR</button>
+    </div>
+</header>
+
+<!-- NAV PRINCIPAL -->
+<nav class="mainnav">
+    <div class="menu-btn">☰</div>
+    <h1>Cenad Noticias</h1>
+    <div class="search-box">
+    <input type="text" placeholder="Buscar notícias...">
+</div>
+</nav>
+
+<main class="container">
+
+
+<!-- CONTEÚDO PRINCIPAL -->
+<section class="grid">
+
+    <!-- NOTÍCIAS -->
+    <div class="noticias">
+
+        <!-- repetir bloco -->
+        <article class="noticia">
+            <img src="../imagens/e1.avif">
+            <div>
+                <a href="noticias/economia/1.html" style="text-decoration: none;">
+                    <h2>Camisa do Brasil na Copa do Mundo é a mais cara entre países campeões e tem alta acima da inflação</h2>
+                    <p>Cruzamento entre a renda média mensal dos brasileiros e os R$ 749,99 cobrados pela Nike mostra que o Brasil é o país onde o preço do uniforme mais pesa no bolso do torcedor.
+                    </p>
+                    <span>Há 15 minutos - Brasil</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="../imagens/e2.avif">
+            <div>
+                <a href="noticias/economia/2.html" style="text-decoration: none;">
+                    <h2>Galípolo diz que uso de dinheiro de fraudes do Master 'chama atenção', mas minimiza risco ao sistema financeiro: '3ª divisão'</h2>
+                    <p>Investigações sobre conduta de Daniel Vorcaro, dono do banco, apontam pagamentos a senador e financiamento de filme sobre Bolsonaro, além de vida de luxo. Galípolo participou de audiência no Senado e foi questionado sobre atuação do Banco Central no caso.
+                    </p>
+                    <span>Hoje - Brasil</span>
+                </a>
+            </div>
+        </article>
+
+        <article class="noticia">
+            <img src="../imagens/e3.avif">
+            <div>
+                <a href="noticias/economia/3.html" style="text-decoration: none;">
+                    <h2>EUA não têm pressa em prorrogar trégua comercial com China, diz Bessent</h2>
+                    <p>
+                    Secretário do Tesouro dos Estados Unidos afirmou que a trégua sobre tarifas e minerais críticos expira em novembro, mas pode ser renovada em encontros previstos entre autoridades americanas e chinesas.
+                    </p>
+                    <span>Há 4 horas em economia</span>
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- MENU LATERAL -->
+<div class="menu-lateral">
+    <div class="fechar-menu">✕</div>
+    <h3>Editorias</h3>
+    <ul>
+    <a href="../index.html"><li>Inicio</li></a>
+    <a href="politica.html"><li>Política</li></a>
+    <a href="economia.html"><li>Economia</li></a>
+    <a href="tecnologia.html"><li>Tecnologia</li></a>
+    <a href="esportes.html"><li>Esportes</li></a>
+    <a href="entretenimento.html"><li>Entretenimento</li></a>
+    </ul>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© Copyright 2000-2026 Globo Comunicação e Participações S.A.</p>
+</footer>
+<script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu-lateral");
+const fecharBtn = document.querySelector(".fechar-menu");
+
+// abrir
+menuBtn.addEventListener("click", () => {
+    menu.classList.add("active");
+});
+
+// fechar pelo X
+fecharBtn.addEventListener("click", () => {
+    menu.classList.remove("active");
+});
+
+// 🔥 EXTRA: clicar fora fecha também (nível profissional)
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>
